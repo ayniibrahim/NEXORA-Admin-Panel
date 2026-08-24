@@ -1,0 +1,6 @@
+{
+  "name": "NEXORA Admin Panel",
+  "description": "NEXORA Admin Panel - A comprehensive enterprise admin dashboard for managing users, products, orders, revenue analytics, and system settings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
