@@ -10,11 +10,11 @@ The project focuses on building a professional dashboard experience with a moder
 
 ## 🌐 Live Demo
 
-🚀 **[View NEXORA Admin Panel](#)**
+🚀 **[View NEXORA Admin Panel](https://nexora-admin-omega.vercel.app/)**
 
-> Add your live deployment URL here when available.
 
----
+
+
 
 ## 📖 About The Project
 
